@@ -77,7 +77,7 @@ exit 0
 
 BEGIN_CID
 NAME: tex/babel
-VERSION: 26.9 2026-06-14
+VERSION: 26.16 2026-11-10
 DEPENDENCIES: tex/docstrip
 KERTEX_VERSION: 0.99.27.00
 LICENSE: The LaTeX Public License 1.3
@@ -86,6 +86,9 @@ KXPATH:
 SOURCES:
 	LCD HOME/
 	GET /macros/latex/required/babel/base/README.md
+	GET babel-code.pdf
+	GET babel-plain.dtx
+	GET babel-plain.pdf
 	GET babel.dtx
 	GET babel.ins
 	GET babel.pdf
