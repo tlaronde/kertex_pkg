@@ -8,7 +8,7 @@
 # It has to be invoked with whatever Bourne shell like interpreter is
 # present on the host.
 #
-# C) 2018, 2020, 2023--2024
+# C) 2018, 2020, 2023--2024, 2026
 #   Thierry Laronde <tlaronde@polynum.com>
 # $Id: pkg.sh,v 1.11 2024/01/21 14:16:47 tlaronde Exp $
 # All rights reserved and absolutely no warranty! Use at your own 
@@ -123,6 +123,8 @@ AUTHOR: Alan Jeffrey
 VERSION: 1.01 (1994-04-06)
 LICENCE: BSD style license
 KERTEX_VERSION: 0.99.18.0
+DEPENDENCIES:
+	latex/nameref
 KXPATH:
 	fonts bbold
 	latex bbold
